@@ -15,6 +15,10 @@ Some issues have been addressed on that branch, specifically:
 * set default output to a folder
 * improved exploded aars folder structure (issue #17)
 
+## Gradle Build 
+
+See the [README](https://github.com/greensopinion/gradle-android-eclipse/blob/2020-experiment/README.md) for general configuration.
+
 The implementation still requires the workaround described in issue #9 in the build.gradle:
 
 ```
