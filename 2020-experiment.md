@@ -42,3 +42,5 @@ buildscript {
     }
 }
 ```
+
+To create the jar file, run `gradle jar` in the plug-in project folder. If you're experimenting with changes, don't forget to rebuild the jar every time you want to try out a new change.
